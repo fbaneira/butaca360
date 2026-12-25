@@ -33,21 +33,33 @@ p{margin:0;max-width:62ch}.band{padding:clamp(40px,6vw,80px) max(5vw,20px)}.in{m
 <p class="nt">Las imágenes están generadas con IA a partir del proyecto. El resultado final puede cambiar, y cada actividad dependerá de lo que permita la licencia.</p></div></section>
 <style>.pr{background:var(--pale)}.inc{font-size:22px;margin-bottom:8px}.pr dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:30px 0 20px;border-top:3px solid var(--ink)}.pr dl div{padding:18px 16px 4px 0;display:flex;flex-direction:column}.pr dt{font-weight:700}.pr dd{margin:0;order:2;font-size:clamp(32px,4vw,50px);font-weight:800;line-height:1.15}.pr dd small{font-size:17px;font-weight:500}@media(max-width:640px){.pr dl{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
 <section class="band pr"><div class="in"><h2>Precios orientativos</h2><dl><div><dt>Una hora</dt><dd>12 €</dd></div><div><dt>Media jornada</dt><dd>30 €</dd></div><div><dt>Día completo</dt><dd>50 €</dd></div><div><dt>Un día fijo a la semana</dt><dd>200 €<small>/mes</small></dd></div></dl><p class="inc"><b>Gastos incluidos: agua, luz e internet. Sin fianza en horas y días sueltos.</b></p><p>Precios sin IVA. Son una primera idea: dinos si te encajan o qué pagarías tú.</p></div></section>
-<style>.d{background:var(--slate);color:#fff}.d .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}.d form{display:grid;gap:18px}.d label{display:grid;gap:6px;font-weight:700}.d select,.d input{min-height:48px;border:0;border-radius:8px;padding:0 12px;font:500 16px Figtree,sans-serif;background:#fff;color:var(--ink);width:100%}.msg{background:#fff;color:var(--ink);border-radius:8px;padding:20px;white-space:pre-wrap;font-size:17px;margin:0 0 16px}.d ol{padding-left:20px;margin:0 0 18px}.d .btn{width:100%}#ok{min-height:26px;margin-top:12px}.d .ig{color:#fff;font-weight:700;display:inline-flex;min-height:44px;align-items:center}@media(max-width:760px){.d .in{grid-template-columns:minmax(0,1fr)}}footer{padding:26px max(5vw,20px);font-size:15px}</style>
-<section class="band d" id="mensaje"><div class="in"><div><h2>Dinos qué necesitas</h2><p style="margin:14px 0 24px">Elige y te preparamos el mensaje. No guardamos ningún dato en esta web ni te comprometes a nada.</p>
-<form id="f"><label for="uso">¿Para qué lo usarías?<select id="uso"><option>consulta</option><option>clases o talleres</option><option>reuniones con clientes</option><option>foto, vídeo o pódcast</option><option>trabajar unos días</option><option>otra cosa</option></select></label>
-<label for="frec">¿Cuánto?<select id="frec"><option>unas horas sueltas</option><option>una tarde fija a la semana</option><option>un día fijo a la semana</option><option>varios días a la semana</option><option>algún día suelto</option></select></label>
-<label for="cuando">¿Qué días y horas te vendrían bien?<input id="cuando" maxlength="80" placeholder="Martes por la tarde" autocomplete="off"></label>
-<label for="precio">¿Te encajan los precios?<select id="precio"><option>me encajan</option><option>me parecen algo altos</option><option>depende de lo que incluya</option></select></label></form></div>
-<div><h2 style="font-size:26px;margin-bottom:16px">Tu mensaje</h2><p class="msg" id="msg" aria-live="polite"></p><button class="btn" id="cp" type="button">Copiar mensaje</button><p id="ok" role="status"></p><p>Después, ábrelo en Instagram y pégalo en un mensaje directo:</p><a class="ig" id="ig" href="#" target="_blank" rel="noopener"></a></div></div></section>
+<style>.d textarea{padding-top:10px;resize:vertical}.d label.ck{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:16px}.d .ck input{width:24px;min-height:24px;height:24px;flex:none;margin:0;padding:0}.d details{font-size:15px}.d summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline}#ok{font-weight:700}.btn:disabled{opacity:.6}.d{background:var(--slate);color:#fff}.d .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}.d form{display:grid;gap:18px}.d label{display:grid;gap:6px;font-weight:700}.d select,.d input,.d textarea{min-height:48px;border:0;border-radius:8px;padding:0 12px;font:500 16px Figtree,sans-serif;background:#fff;color:var(--ink);width:100%}.msg{background:#fff;color:var(--ink);border-radius:8px;padding:20px;white-space:pre-wrap;font-size:17px;margin:0 0 16px}.d ol{padding-left:20px;margin:0 0 18px}.d .btn{width:100%}#ok{min-height:26px;margin-top:12px}.d .ig{color:#fff;font-weight:700;display:inline-flex;min-height:44px;align-items:center}@media(max-width:760px){.d .in{grid-template-columns:minmax(0,1fr)}}footer{padding:26px max(5vw,20px);font-size:15px}</style>
+<section class="band d" id="mensaje"><div class="in"><div><h2>Dinos qué necesitas</h2><p style="margin:14px 0 24px">Tardas un minuto y no te compromete a nada. Nos ayuda a saber si hay interés y en qué horarios.</p><p>¿Prefieres Instagram? Escríbenos a <a class="ig" href="https://www.instagram.com/butaca360.arteixo/" target="_blank" rel="noopener">@butaca360.arteixo</a></p></div>
+<form id="f"><label for="uso">¿Para qué lo usarías?<select id="uso" name="Uso"><option>Consulta</option><option>Clases o talleres</option><option>Reuniones con clientes</option><option>Foto, vídeo o pódcast</option><option>Trabajar unos días</option><option>Otra cosa</option></select></label>
+<label for="frec">¿Cuánto?<select id="frec" name="Frecuencia"><option>Unas horas sueltas</option><option>Una tarde fija a la semana</option><option>Un día fijo a la semana</option><option>Varios días a la semana</option><option>Algún día suelto</option></select></label>
+<label for="cuando">¿Qué días y horas te vendrían bien?<input id="cuando" name="Horario" maxlength="100" placeholder="Martes por la tarde" autocomplete="off"></label>
+<label for="precio">¿Te encajan los precios?<select id="precio" name="Precios"><option>Me encajan</option><option>Me parecen algo altos</option><option>Depende de lo que incluya</option></select></label>
+<label for="nombre">Tu nombre<input id="nombre" name="Nombre" maxlength="80" autocomplete="name" required></label>
+<label for="contacto">Correo o teléfono<input id="contacto" name="Contacto" maxlength="120" required></label>
+<label for="nota">¿Algo más? (opcional)<textarea id="nota" name="Comentario" rows="3" maxlength="1000"></textarea></label>
+<input type="checkbox" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<label for="ok1" class="ck"><input type="checkbox" id="ok1" required><span>Acepto que BUTACA360 use estos datos para responderme.</span></label>
+<button class="btn" id="env" type="submit">Enviar</button><p id="ok" role="status"></p>
+<details><summary>Qué hacemos con tus datos</summary><p>El titular de BUTACA360 los usa solo para responderte y valorar el interés en el espacio. Se envían a través de Web3Forms y no se ceden a nadie más. Los borraremos cuando termine esta consulta o cuando nos lo pidas. Para verlos, corregirlos o borrarlos, escríbenos a @butaca360.arteixo en Instagram. También puedes reclamar ante la Agencia Española de Protección de Datos.</p></details></form></div></section>
 <footer><div class="in">BUTACA360, Arteixo. Proyecto pendiente de licencia y obra. Sin fecha de apertura ni reservas por ahora.</div></footer>
 <script>{
-// Cambia aquí el usuario de Instagram
-const IG='butaca360.arteixo';
-const $=i=>document.getElementById(i),a=$('ig');a.href='https://www.instagram.com/'+IG+'/';a.textContent='@'+IG;
-const txt=()=>`Hola, me interesa BUTACA360.\nLo usaría para: ${$('uso').value}.\nNecesitaría: ${$('frec').value}${$('cuando').value.trim()?' ('+$('cuando').value.trim()+')':''}.\nPrecios: ${$('precio').value}.`;
-const up=()=>{$('msg').textContent=txt();$('ok').textContent=''};
-$('f').addEventListener('input',up);$('f').addEventListener('submit',e=>e.preventDefault());up();
-$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt());$('ok').textContent='Copiado. Pégalo en Instagram.'}catch{const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('ok').textContent='Mensaje seleccionado: cópialo a mano.'}});
+// Clave pública de Web3Forms: solo sirve para enviar mensajes al titular
+const KEY='2a3225e1-ede7-4bb8-8a12-16e46c6a26a8';
+const $=i=>document.getElementById(i),f=$('f'),FALLO='No se ha podido enviar. Prueba otra vez o escríbenos por Instagram.';
+f.addEventListener('submit',async e=>{e.preventDefault();
+  const d=Object.fromEntries(new FormData(f)),c=d.Contacto.trim();
+  if(!/^\S+@\S+\.\S+$/.test(c)&&c.replace(/\D/g,'').length<9){$('ok').textContent='Revisa el correo o el teléfono, para poder responderte.';$('contacto').focus();return}
+  Object.assign(d,{access_key:KEY,subject:'BUTACA360: interés de '+d.Nombre,from_name:'Web BUTACA360'});
+  if(c.includes('@'))d.replyto=c;
+  $('env').disabled=true;$('ok').textContent='Enviando…';
+  try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}),j=await r.json();
+    if(!r.ok||!j.success)throw 0;f.reset();$('ok').textContent='Recibido, gracias. Te escribiremos cuando haya novedades.'}
+  catch{$('ok').textContent=FALLO}
+  $('env').disabled=false});
 }</script>
 </body></html>
